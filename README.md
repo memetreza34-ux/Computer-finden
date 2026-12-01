@@ -1,3 +1,6 @@
+## KORREKTUR 01.12.2026 – Desktop bis 300 €
+Die drei ursprünglichen AMSO-Konfigurationen kosten laut Nutzer nach Auswahl ca. 400 € und sind ausgeschlossen. [Korrigierte Recherche](DESKTOP-300-EURO-TOP3-2026-12-01.md) enthält konkrete private Angebote und Einschränkungen. Noch keine überzeugende vollständige Top3, keine Kaufentscheidung. Nur tatsächliche Gesamtpreise bis 300 €, keine Varianten-Einstiegspreise.
+
 ## AKTUELLER SUCHAUFTRAG – 01.12.2026: stationärer PC bis 300 €
 Neue separate Suche: Cloud-KI/Business, viel RAM und SSD, mittelmäßige CPU ausreichend, keine lokale KI als Anforderung. Gebraucht/B-Ware/Refurbished akzeptiert. [Desktop-Top3 bis 300 €](DESKTOP-300-EURO-TOP3-2026-12-01.md): Fujitsu P958 (64GB/1TB, Vergleich 221 €), Dell 5070 (64GB/1TB, 231 €), HP 600 G5 (32GB/1TB, 235 €), jeweils i5-9500. **Nur vorläufige Preisvergleichstreffer; genaue Händler-Variantenpreise nicht verifiziert.** Maximal 300 € gesamt, keine Bestellung. Ältere Laptop-Recherche bleibt historisch erhalten.
 
