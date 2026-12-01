@@ -1,3 +1,8 @@
+# Weitere Korrektur – 01.12.2026
+Nutzer meldet HP EliteDesk 800 G4 für 150 € und separate RAM-Angebote ebenfalls als nicht mehr verfügbar. Nicht erneut empfehlen. Neue Suche liefert im aktuellen Suchindex einen i7-6700K/32GB/500GB SSD in Treptow für 225 € VB (https://www.kleinanzeigen.de/s-pcs/treptow/c228l3479) und einen Dell 3060 i5-8500/32GB/512GB NVMe+1TB HDD in Marzahn für 300 € (https://www.kleinanzeigen.de/s-pcs/berlin/i5-8500/k0c228l3331), aber direkte Artikelseiten konnten nicht eindeutig ermittelt und aktuell verifiziert werden. i7-6700K ohne offiziellen Win11-Support. Direkt geprüfte neuere Angebote: Reinickendorf Ryzen 7 5800X/32GB/500GB 500 € VB (29.11., ausgeschlossen), Köpenick Ryzen 5 3600/32GB/512GB 700 € VB (ausgeschlossen), Lenovo M75q 32GB/512GB 569 € (Händler in Wien trotz Berlin-Anzeige, ausgeschlossen). Händler-Konfiguratoren erneut nicht ohne bestätigten Endpreis empfehlen. Keine belastbare neue Kaufempfehlung bis 300 € in Berlin gefunden. Live-Suchseiten statt unzuverlässiger Einzelanzeigen verwenden; Verfügbarkeit in Nutzer-Browser prüfen. Keine Bestellung.
+
+---
+
 # Vertiefte Berlin-Suche – 01.12.2026, Preis-Leistungs-Favorit
 Neue Strategie: preiswerten Business-Mini-PC mit 512GB SSD kaufen und RAM selbst auf 32GB erweitern, statt 300–400 € für Komplett-PC auszugeben. Nutzer sucht besten günstigen PC; Budget 300 € unverändert.
 - HP EliteDesk 800 G4 DM, 150 €, i5-8500T (6C/6T), 16GB DDR4, 512GB NVMe, Win11 Pro, WLAN/BT, 65W Netzteil, Abholung Berlin-Köpenick/Treptow (Ort genau bestätigen). Anzeige vom 17.10., Direktseite heute gecrawlt, Bestand nicht vom Verkäufer bestätigt. https://www.kleinanzeigen.de/s-anzeige/hp-elitedesk-800-g4-dm-mini-pc/3543899530-228-3364
