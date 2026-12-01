@@ -1,3 +1,15 @@
+# Vertiefte Berlin-Suche – 01.12.2026, Preis-Leistungs-Favorit
+Neue Strategie: preiswerten Business-Mini-PC mit 512GB SSD kaufen und RAM selbst auf 32GB erweitern, statt 300–400 € für Komplett-PC auszugeben. Nutzer sucht besten günstigen PC; Budget 300 € unverändert.
+- HP EliteDesk 800 G4 DM, 150 €, i5-8500T (6C/6T), 16GB DDR4, 512GB NVMe, Win11 Pro, WLAN/BT, 65W Netzteil, Abholung Berlin-Köpenick/Treptow (Ort genau bestätigen). Anzeige vom 17.10., Direktseite heute gecrawlt, Bestand nicht vom Verkäufer bestätigt. https://www.kleinanzeigen.de/s-anzeige/hp-elitedesk-800-g4-dm-mini-pc/3543899530-228-3364
+- Separates 32GB-Kit (2x16GB DDR4-3200 SO-DIMM, 2Rx8), 90 €, Abholung Schöneweide, Anzeige vom 10.11., Direktseite vor fünf Tagen gecrawlt. https://www.kleinanzeigen.de/s-anzeige/32gb-2x16gb-ddr4-ram-3200mhz-so-dimm/3567418379-225-9659
+- Summe bei Abholung 240 €. HP unterstützt 2 SO-DIMM und 32GB DDR4-2666; 3200er JEDEC-RAM sollte heruntertakten, konkrete Module vor Kauf testen, vorhandene Bestückung erfragen; bei 1x16GB reicht ggf. ein zusätzlicher passender Riegel. Quelle https://www.kingston.com/de/memory/search/model/98517/hp-hpe-elitedesk-800-g4-desktop-mini
+- Alternative passendes 2x16GB Samsung DDR4-2666 SO-DIMM Kit, 120 €, Abholung Treptow, Direktseite heute gecrawlt, Gesamt 270 €. https://www.kleinanzeigen.de/s-anzeige/32gb-2x-16gb-samsung-ddr4-2666mhz-so-dimm-laptop/3570948046-225-9659
+- Alternative PC Treptow i5-10400/512GB SSD/1TB HDD, 180 € VB, nur 8GB laut Suchindex, RAM-Typ/Slots/Windows offen, kein belegtes 32GB-Upgrade im Budget. https://www.kleinanzeigen.de/s-anzeige/pc-i-5-10400-samsung-ssd-512-gb-hgst-1-tb/3584215769-228-9659
+- Dell 5090 Micro i5-10500T/16GB/512GB, 270 €, ein RAM-Slot frei, Frohnau, +16GB 60 € laut separater Anzeige =330 €, nur nach Preisnachlass interessant. https://www.kleinanzeigen.de/s-anzeige/dell-optiplex-5090-micro-i5-10500t-16gb-512gb-ssd-wlan-win11-pro/3583637648-228-3454
+- Ausgeschlossen: Rudow i5-10400F/32GB 222 € ohne nachgewiesene GPU und SSD, CPU ohne iGPU; Steglitz Ryzen 2600/32GB 250 € nur 120GB SSD; teure Gaming-PCs, nicht verifizierte Index-Angebote. Keine drei gleichwertigen vollständigen Angebote belegt. Keine Bestellung, keine Verkäufer kontaktiert. 240 € ist Summe zweier Angebote, nicht garantiert; zuerst Verfügbarkeit/Kompatibilität/SSD-Zustand prüfen.
+
+---
+
 # Berlin-Suche – 01.12.2026 (aktuell)
 Nutzer meldet vorherige drei Privatangebote als weg. Neue Vorgabe: Standort Berlin, persönliche Abholung bevorzugt; maximal 300 €. Außerhalb Berlins nicht mehr empfehlen.
 - Wedding: i5-9600K/32GB DDR4/1TB Crucial P3 Plus NVMe/Win11 Pro/WLAN/Corsair TX650M, 300 € VB, nur Abholung. SSD-Gesundheit 82 % laut Verkäufer. https://www.kleinanzeigen.de/s-anzeige/desktop-pc-i5-9600k-32gb-ram-1tb-nvme-fractal-north/3564603384-228-3509
