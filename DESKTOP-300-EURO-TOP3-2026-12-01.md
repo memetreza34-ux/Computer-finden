@@ -1,3 +1,12 @@
+# Berlin-Suche – 01.12.2026 (aktuell)
+Nutzer meldet vorherige drei Privatangebote als weg. Neue Vorgabe: Standort Berlin, persönliche Abholung bevorzugt; maximal 300 €. Außerhalb Berlins nicht mehr empfehlen.
+- Wedding: i5-9600K/32GB DDR4/1TB Crucial P3 Plus NVMe/Win11 Pro/WLAN/Corsair TX650M, 300 € VB, nur Abholung. SSD-Gesundheit 82 % laut Verkäufer. https://www.kleinanzeigen.de/s-anzeige/desktop-pc-i5-9600k-32gb-ram-1tb-nvme-fractal-north/3564603384-228-3509
+- Spandau: HP ProDesk 400 G6 Mini, i5 10. Generation (genaues Modell offen), 24GB/512GB NVMe/WLAN6, 250 €, 26.11.2026. Abholung anfragen. 32GB/1TB optional, Preis unbekannt; nicht als 250-€-Konfiguration ausgeben. https://www.kleinanzeigen.de/s-anzeige/hp-prodesk-400-g6-24gb-ram-512gb-ssd-wifi-6/3582843272-228-3432
+- Neukölln: i7-12700KF/32GB/1TB NVMe/GT730/Win11 Pro, 350 € VB, nur Abholung und Test möglich. Nur bei bestätigter Verhandlung auf <=300 €; aktuell über Budget. https://www.kleinanzeigen.de/s-anzeige/intel-i7-12700kf-pc-32gb-ram-1tb-nvme-ssd-win-11-pro/3561630550-228-3394
+Direktseiten enthalten konkrete Anzeigen, jedoch Crawl-Zeitpunkte 3 Tage bis 3 Wochen alt; tatsächliche Verfügbarkeit nicht garantiert. Nur Wedding erfüllt die Zielausstattung zum ausgewiesenen Preis vollständig. Marzahn Dell 3060 32GB/512GB 300 € nur in Suchindex, direkte Seite nicht verifiziert, daher ausgeschlossen. Keine Bestellung oder Kontaktaufnahme.
+
+---
+
 # KORREKTUR 01.12.2026 – bisherige Top 3 ausgeschlossen
 
 Nutzer hat die tatsächlichen Variantenpreise nach Auswahl überprüft: alle ungefähr 400 €. Die alten Vergleichspreise 221/231/235 € sind nicht belastbar und keine Kaufempfehlung. Künftig feste Konfiguration und Endpreis inkl. Versand prüfen; keine ab-Preise oder nicht überprüfbare Preisvergleichsvarianten. AMSO nennt für Dell 3070 i5-9500/32GB/512GB tatsächlich 400 € (https://amso.eu/de/search?counter=6&node=862&traits=15985).
