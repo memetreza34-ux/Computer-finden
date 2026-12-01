@@ -1,3 +1,18 @@
+# KORREKTUR 01.12.2026 – bisherige Top 3 ausgeschlossen
+
+Nutzer hat die tatsächlichen Variantenpreise nach Auswahl überprüft: alle ungefähr 400 €. Die alten Vergleichspreise 221/231/235 € sind nicht belastbar und keine Kaufempfehlung. Künftig feste Konfiguration und Endpreis inkl. Versand prüfen; keine ab-Preise oder nicht überprüfbare Preisvergleichsvarianten. AMSO nennt für Dell 3070 i5-9500/32GB/512GB tatsächlich 400 € (https://amso.eu/de/search?counter=6&node=862&traits=15985).
+
+## Erneute Suche: konkrete private Angebote, keine endgültige Top 3
+- Glienicke/Nordbahn: i7-4771, 32GB DDR3, 256GB RAID0 SSD +500GB HDD, 125 €; ausdrücklich 20 € Aufpreis für 500GB SSD ohne RAID, 145 € bei Abholung, Versand ab 9,90 €. Alte CPU ohne offiziellen Win11-Support; Verkäufer behauptet Win11 Pro aktiviert. https://www.kleinanzeigen.de/s-anzeige/leiser-office-pc-mit-core-i7-32gb-ddr3-ssd-hdd-win11-zubehoer/3556120332-228-7778
+- Berlin-Mitte: HP ProDesk 400 G4 laut Anzeige i5-8500T/32GB/256GB SSD+1TB HDD, 300 € Abholung, Linux, Windows 11 Installation auf Wunsch (Lizenz ungeklärt); wenig SSD, nicht bevorzugt. https://www.kleinanzeigen.de/s-anzeige/hp-prodesk-400-g4-mini-pc-i5-8500t-32gb-ram-256gb-ssd-1tb-h/3572997513-228-3522
+- Aue: i7-4790/32GB/1TB SATA SSD/RTX3050 8GB, 300 € + Versand ab 9,90 € = mindestens 309,90 €; CPU ohne offiziellen Windows-11-Support. Nur bei Abholung bzw. verhandeltem Gesamtpreis <=300 € und nach Prüfung. https://www.kleinanzeigen.de/s-anzeige/-gaming-pc-i7-4790-rtx-3050-8gb-32gb-ram-1tb-ssd-win11/3563500133-228-4029
+
+Direktseiten waren abrufbar, tatsächlicher Verkäuferbestand nicht bestätigt. Keine drei Angebote gefunden, die moderne, offiziell Windows-11-taugliche CPU, 32GB und 1TB SSD unter 300 € vereinen. Nicht vorschnell kaufen. Keine Bestellung, kein Kontakt.
+
+---
+
+## Historische, verworfene Recherche
+
 # Desktop-PC bis 300 € – Top 3 (01.12.2026)
 
 ## Aktueller Suchauftrag
