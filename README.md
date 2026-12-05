@@ -1,3 +1,6 @@
+## Ergänzung 05.12.2026 – Sachleistungen und Mitgliedervorteile
+[Förderungen und Sachleistungen 2027](FOERDERUNG-SACHLEISTUNGEN-2027.md): Conrad-Stiftung, VDE, GI, NBB Campus, weitere Kostenübernahmen und Händlerrabatte. Sachleistungen statt direkter Geldstipendien priorisieren; keine Förderzusage. Langfristige PC-Beobachtung: [Black Friday 2027](TOP3-DESKTOP-BLACK-FRIDAY-2027.md).
+
 ## KORREKTUR 01.12.2026 – Desktop bis 300 €
 Die drei ursprünglichen AMSO-Konfigurationen kosten laut Nutzer nach Auswahl ca. 400 € und sind ausgeschlossen. [Korrigierte Recherche](DESKTOP-300-EURO-TOP3-2026-12-01.md) enthält konkrete private Angebote und Einschränkungen. Noch keine überzeugende vollständige Top3, keine Kaufentscheidung. Nur tatsächliche Gesamtpreise bis 300 €, keine Varianten-Einstiegspreise.
 
